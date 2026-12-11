@@ -1,4 +1,3 @@
----
 permalink: /
 title: "Xiaofeng Liu (刘晓峰)"
 excerpt: "About me"
@@ -15,6 +14,15 @@ My research centers on System Security (especially on protocol) at both the desi
 
 Publications
 ------
+**How Secure is Seamlessness? A Comprehensive Analysis of Continuity Authentication Protocols in Android**<br/>
+**Xiaofeng Liu**, Xiangpu Song(✉️), Yilin Li, Qinsheng Hou, Zixuan Wei, Lihang You, Chengyu Hu, Jianliang Wu(✉️), and Shanqing Guo(✉️). In Proceedings of the USENIX Security Symposium (Security), 2027<br/>
+
+**ShadowPay: Uncovering Transaction-Level Money Laundering in the Mobile Underground Economy**<br/>
+Yilin Li, Chaoshun Zuo, Qinsheng Hou, Pengcheng Ren, **Xiaofeng Liu**(✉️), Shanqing Guo(✉️), Jianliang Wu, Haixin Duan, and Qingchuan Zhao. IEEE Transactions on Software Engineering (TSE), 2026<br/>
+
+**PSFuzzer: A Multi-Party Protocol Fuzzer for Publish/Subscribe Protocols**<br/>
+Xiangpu Song, Yingpei Zeng, **Xiaofeng Liu**, Xiaolei Liu(✉️), and Shanqing Guo(✉️). IEEE Transactions on Information Forensics and Security (TIFS), 2026<br/>
+
 **"Tap" Without Tapping: A Tag Discovery Forgery Attack on Android NFC**<br/>
 Yilin Li, Jianliang Wu(✉️), Chaoshun Zuo, Qingchuan Zhao, **Xiaofeng Liu**(✉️), Xiangpu Song, Chengyu Hu, Shanqing Guo(✉️). In Proceedings of the USENIX Security Symposium (Security), 2026<br/>
 
@@ -43,7 +51,7 @@ Qinsheng Hou, Wenrui Diao, Yanhao Wang, Chenglin Mao, Lingyun Ying, Song Liu, **
 Fengyan Lv, Cheng Liu, **Xiaofeng Liu**, Chengyu Hu, Zhihao Chen, Shanqing Guo(✉️). In Proceedings of the IEEE International Conference on Communications (ICC), 2023  <br/>
 
 **Large-scale Security Measurements on the Android Firmware Ecosystem**<br/>
-Qinsheng Hou, Wenrui Diao, Yanhao Wang, **Xiaofeng Liu**, Song Liu, Lingyun Ying, Shanqing Guo(✉️), Yuanzhi Li, Meining Nie, and Haixin Duan. In Proceedings of the IEEE/ACM International Conference on Software Engineering (ICSE), 2022  <br/>
+Qinsheng Hou, Wenrui Diao, Yanhao Wang, **Xiaofeng Liu**, Song Liu, Shanqing Guo(✉️), Yuanzhi Li, Meining Nie, and Haixin Duan. In Proceedings of the IEEE/ACM International Conference on Software Engineering (ICSE), 2022  <br/>
 
 
 
@@ -78,5 +86,3 @@ Vulnerabilities and Acknowledgments
 - **SVE**
   - **2024 (1)**: SVE-2024-1883(same as CVE-2025-20899)
   - **2022 (5)**: SVE-2022-1176, SVE-2022-1177(Moderate, $800), SVE-2022-1178(HIGH, $2500), SVE-2022-1179(HIGH, $2500), SVE-2022-1180
-
- 
