@@ -19,10 +19,10 @@ Publications
 **Xiaofeng Liu**, Xiangpu Song(✉️), Yilin Li, Qinsheng Hou, Zixuan Wei, Lihang You, Chengyu Hu, Jianliang Wu(✉️), and Shanqing Guo(✉️). In Proceedings of the USENIX Security Symposium (Security), 2027<br/>
 
 **ShadowPay: Uncovering Transaction-Level Money Laundering in the Mobile Underground Economy**<br/>
-Yilin Li, Chaoshun Zuo, Qinsheng Hou, Pengcheng Ren, **Xiaofeng Liu**(✉️), Shanqing Guo(✉️), Jianliang Wu, Haixin Duan, and Qingchuan Zhao. IEEE Transactions on Information Forensics and Security (TIFS), 2026<br/>
+Yilin Li, Chaoshun Zuo, Qinsheng Hou, Pengcheng Ren, **Xiaofeng Liu**(✉️), Shanqing Guo(✉️), Jianliang Wu, Haixin Duan, and Qingchuan Zhao. IEEE Transactions on Information Forensics and Security (TIFS), 2026 [[html]](https://doi.org/10.1109/TIFS.2026.3763635)<br/>
 
 **PSFuzzer: A Multi-Party Protocol Fuzzer for Publish/Subscribe Protocols**<br/>
-Xiangpu Song, Yingpei Zeng, **Xiaofeng Liu**(✉️), Xiaolei Liu, and Shanqing Guo(✉️). IEEE Transactions on Software Engineering (TSE), 2026<br/>
+Xiangpu Song, Yingpei Zeng, **Xiaofeng Liu**(✉️), Xiaolei Liu, and Shanqing Guo(✉️). IEEE Transactions on Software Engineering (TSE), 2026 [[html]](https://doi.org/10.1109/TSE.2026.3726519)<br/>
 
 **"Tap" Without Tapping: A Tag Discovery Forgery Attack on Android NFC**<br/>
 Yilin Li, Jianliang Wu(✉️), Chaoshun Zuo, Qingchuan Zhao, **Xiaofeng Liu**(✉️), Xiangpu Song, Chengyu Hu, Shanqing Guo(✉️). In Proceedings of the USENIX Security Symposium (Security), 2026<br/>
